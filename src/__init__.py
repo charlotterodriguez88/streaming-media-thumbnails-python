@@ -1,0 +1,1 @@
+"""Thumbnail service example package."""
